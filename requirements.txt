@@ -2,7 +2,7 @@ alabaster==1.0.0
 astmonkey==0.3.6
 astor==0.8.1
 attrs==26.1.0
-Babel==2.18.0
+Babel==2.19.0
 bleach==6.4.0
 bytecode==0.19.2
 certifi==2026.11.20
