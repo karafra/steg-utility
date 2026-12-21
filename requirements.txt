@@ -54,7 +54,7 @@ six==1.17.0
 snowballstemmer==3.2.1
 termcolor==3.4.0
 toml==0.10.2
-tqdm==4.70.1
+tqdm==4.70.2
 twine==7.0.0
 typing-extensions==4.16.0
 typing-inspect==0.9.0
