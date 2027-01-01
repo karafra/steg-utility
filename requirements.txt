@@ -28,7 +28,7 @@ mockito==2.0.4
 MutPy-Pynguin==0.7.1
 mypy-extensions==1.2.0
 networkx==3.7
-numpy==2.5.5
+numpy==2.6.0
 opencv-python==5.1.0.95
 ordered-set==4.1.0
 packaging==26.4
